@@ -11,10 +11,8 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=Zotero \
-    NO_GAMEPAD=true \
     SELKIES_DESKTOP=true \
-    PIXELFLUX_WAYLAND=true \
-    NO_FULL=true
+    PIXELFLUX_WAYLAND=true
 
 RUN \
   echo "**** add icon ****" && \
@@ -50,9 +48,6 @@ RUN \
   mv \
     /usr/bin/chromium \
     /usr/bin/chromium-real && \
-  sed -i \
-    's/NLMC/NLIMC/g' \
-    /etc/xdg/openbox/rc.xml && \
   sed -i \
     -e "s@^Icon=.*@Icon=/opt/zotero/icons/icon64.png@" \
     -e "s@^Exec=.*@Exec=/opt/zotero/zotero -url %U@" \
