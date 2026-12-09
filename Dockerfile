@@ -24,6 +24,7 @@ RUN \
   apt-get install --no-install-recommends -y \
     chromium \
     chromium-l10n \
+    gnome-keyring \
     lbzip2 \
     libdbus-glib-1-2 \
     xz-utils && \
